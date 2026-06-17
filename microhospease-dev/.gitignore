@@ -1,0 +1,21 @@
+# Maven build files
+target/
+**/target/
+
+# Node modules and build output
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Logs and reporting
+*.log
+reporting-service/reports/
